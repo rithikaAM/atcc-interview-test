@@ -1,0 +1,363 @@
+<%- include('partials/header', { title: 'Networking | ATCC' }) %> <%-
+include('partials/navbar', { page: 'networking' }) %>
+
+<main>
+  <!-- small helper to keep highlight images uniform -->
+  <style>
+    .feature-img {
+      height: 230px;
+      width: 100%;
+      object-fit: cover;
+    }
+  </style>
+
+  <!-- HERO -->
+  <section
+    class="position-relative text-white"
+    style="
+      background: linear-gradient(
+          0deg,
+          rgba(0, 0, 0, 0.55),
+          rgba(0, 0, 0, 0.55)
+        ),
+        url('/img/new1.jpg') center/cover no-repeat;
+      min-height: 48vh;
+    "
+  >
+    <div
+      class="container d-flex flex-column justify-content-center align-items-start"
+      style="min-height: 48vh"
+    >
+      <h1 class="display-5 fw-bold mb-3">Professional & Social Networking</h1>
+      <p class="lead mb-4" style="max-width: 720px">
+        Connecting 5,000+ members across Canada through mentorship, events, and
+        community.
+      </p>
+      <div class="d-flex gap-2">
+        <a class="btn btn-warning" href="/events">View Networking Events</a>
+        <a class="btn btn-outline-light" href="/contact#volunteer"
+          >Become a Mentor</a
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img
+            src="/img/new1.jpg"
+            class="card-img-top feature-img"
+            alt="Mentorship Circles"
+          />
+          <div class="card-body">
+            <h5 class="card-title mb-2">Mentorship Circles</h5>
+            <p class="card-text">
+              Small groups pairing students and newcomers with experienced
+              professionals.
+            </p>
+            <a class="btn btn-outline-primary btn-sm" href="#mentorship"
+              >Learn more</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img
+            src="/img/new3.jpg"
+            class="card-img-top feature-img"
+            alt="Career Networking Nights"
+          />
+          <div class="card-body">
+            <h5 class="card-title mb-2">Career Networking Nights</h5>
+            <p class="card-text">
+              Employer meetups, resume clinics, and opportunities to grow your
+              network.
+            </p>
+            <a class="btn btn-outline-primary btn-sm" href="#career"
+              >Learn more</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img
+            src="/img/new4.jpeg"
+            class="card-img-top feature-img"
+            alt="Community Mixers"
+          />
+          <div class="card-body">
+            <h5 class="card-title mb-2">Community Mixers</h5>
+            <p class="card-text">
+              Social gatherings and cultural meetups that spark meaningful
+              connections.
+            </p>
+            <a class="btn btn-outline-primary btn-sm" href="#mixers"
+              >Learn more</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS CTA -->
+  <section class="py-4 bg-light">
+    <div
+      class="container d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3"
+    >
+      <div>
+        <h2 class="h4 mb-1">Upcoming Networking Events</h2>
+        <p class="text-muted mb-0">Browse and register on our Events page.</p>
+      </div>
+      <a class="btn btn-primary" href="/events">Browse Events</a>
+    </div>
+  </section>
+
+  <!-- MENTORSHIP SNAPSHOT -->
+  <section id="mentorship" class="container py-5">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <h2 class="h3 mb-3">Mentorship Snapshot</h2>
+        <p>
+          Our circles connect the community across 13 specialized teams, helping
+          members navigate studies, careers, and life in Canada.
+        </p>
+        <ul class="list-inline mb-4">
+          <li
+            class="list-inline-item badge bg-dark-subtle text-dark-emphasis p-2"
+          >
+            140+ mentors
+          </li>
+          <li
+            class="list-inline-item badge bg-dark-subtle text-dark-emphasis p-2"
+          >
+            13 teams
+          </li>
+          <li
+            class="list-inline-item badge bg-dark-subtle text-dark-emphasis p-2"
+          >
+            5,000+ members
+          </li>
+        </ul>
+        <a class="btn btn-outline-primary" href="/contact#volunteer"
+          >Join a Circle</a
+        >
+      </div>
+      <div class="col-lg-6">
+        <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+          <img
+            src="/img/new1.jpg"
+            alt="Mentor guiding a newcomer"
+            class="w-100 h-100 object-fit-cover"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER -->
+  <section id="career" class="container pb-5">
+    <h2 class="h3 mb-3">Career Networking Nights</h2>
+    <p class="mb-3">
+      Resume reviews, mock interviews, and employer Q&As hosted by ATCC
+      volunteers and partners.
+    </p>
+    <div class="table-responsive">
+      <table class="table align-middle">
+        <thead>
+          <tr>
+            <th>Program</th>
+            <th>Frequency</th>
+            <th>Who can join</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mentorship Circles</td>
+            <td>Quarterly</td>
+            <td>Students & Early-career</td>
+          </tr>
+          <tr>
+            <td>Resume & Interview Clinics</td>
+            <td>Monthly</td>
+            <td>Open to all members</td>
+          </tr>
+          <tr>
+            <td>Employer Meetups</td>
+            <td>Bi-annual</td>
+            <td>Members & Volunteers</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- MIXERS -->
+  <section id="mixers" class="container pb-5">
+    <h2 class="h3 mb-3">Community Mixers</h2>
+    <p>
+      Casual meetups across Canadian cities to connect peers, share stories, and
+      collaborate on ideas.
+    </p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="container pb-5">
+    <h2 class="h4 mb-3">Frequently Asked Questions</h2>
+    <div class="accordion" id="networkingFAQ">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q1">
+          <button
+            class="accordion-button"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#a1"
+          >
+            How do I join networking events?
+          </button>
+        </h2>
+        <div
+          id="a1"
+          class="accordion-collapse collapse show"
+          data-bs-parent="#networkingFAQ"
+        >
+          <div class="accordion-body">
+            Go to the Events page, choose an event, and follow the registration
+            instructions there.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q2">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#a2"
+          >
+            Who can attend?
+          </button>
+        </h2>
+        <div
+          id="a2"
+          class="accordion-collapse collapse"
+          data-bs-parent="#networkingFAQ"
+        >
+          <div class="accordion-body">
+            Most networking events are open to members and volunteers; some
+            special events may have limited capacity.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q3">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#a3"
+          >
+            Do I need to be a member?
+          </button>
+        </h2>
+        <div
+          id="a3"
+          class="accordion-collapse collapse"
+          data-bs-parent="#networkingFAQ"
+        >
+          <div class="accordion-body">
+            Membership is recommended for full benefits, but many events welcome
+            non-members too.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q4">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#a4"
+          >
+            Are events free?
+          </button>
+        </h2>
+        <div
+          id="a4"
+          class="accordion-collapse collapse"
+          data-bs-parent="#networkingFAQ"
+        >
+          <div class="accordion-body">
+            Most community mixers are free; some workshops or partner events may
+            have a small fee.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q5">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#a5"
+          >
+            How do I become a mentor?
+          </button>
+        </h2>
+        <div
+          id="a5"
+          class="accordion-collapse collapse"
+          data-bs-parent="#networkingFAQ"
+        >
+          <div class="accordion-body">
+            Use the Contact/Volunteer form and select "Mentorship". Our team
+            will reach out.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spinner fallback: hide any preloader that might remain -->
+  <script>
+    (function () {
+      function hideSpinners() {
+        var els = document.querySelectorAll("#spinner");
+        els.forEach(function (el) {
+          el.classList.remove("show");
+          el.style.display = "none";
+        });
+      }
+      document.addEventListener("DOMContentLoaded", hideSpinners);
+      window.addEventListener("load", hideSpinners);
+      setTimeout(hideSpinners, 2000); // safety net
+    })();
+  </script>
+
+  <!-- FINAL CTA -->
+  <section class="py-4 bg-light">
+    <div
+      class="container d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3"
+    >
+      <div>
+        <h2 class="h5 mb-1">Ready to connect?</h2>
+        <p class="text-muted mb-0">
+          Join 140+ volunteers across 13 teams building community across Canada.
+        </p>
+      </div>
+      <div class="d-flex gap-2">
+        <a class="btn btn-warning" href="/events">View Events</a>
+        <a class="btn btn-primary" href="/contact#volunteer">Volunteer</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>
